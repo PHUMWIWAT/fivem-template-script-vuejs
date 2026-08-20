@@ -1,0 +1,10 @@
+{
+  "name": "fivem-vuejs-iconify",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --cwd web run dev",
+    "build": "bun --cwd web run build",
+    "release": "bun scripts/release.ts"
+  }
+}

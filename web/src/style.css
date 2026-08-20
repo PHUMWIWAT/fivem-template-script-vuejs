@@ -1,0 +1,136 @@
+:root {
+  --text: #d6d3de;
+  --text-h: #f6f4fb;
+  --muted: #9b96a8;
+  --panel: rgba(16, 14, 22, 0.92);
+  --border: rgba(255, 255, 255, 0.08);
+  --accent: #c084fc;
+  --accent-bg: rgba(192, 132, 252, 0.16);
+  --shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: transparent;
+  font-family: var(--sans);
+  color: var(--text);
+}
+
+#app {
+  pointer-events: none;
+}
+
+.nui-root {
+  pointer-events: auto;
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  background: rgba(0, 0, 0, 0.35);
+}
+
+.panel {
+  width: min(420px, calc(100vw - 48px));
+  padding: 22px 24px 20px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--panel);
+  box-shadow: var(--shadow);
+}
+
+.panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.badge,
+.icon-btn,
+.primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.badge svg,
+.icon-btn svg,
+.primary svg {
+  width: 16px;
+  height: 16px;
+}
+
+.badge {
+  color: var(--accent);
+  background: var(--accent-bg);
+  border-radius: 999px;
+  padding: 6px 10px;
+  font-size: 13px;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 28px;
+  font-weight: 600;
+  color: var(--text-h);
+}
+
+p {
+  margin: 0;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+code {
+  font-family: var(--mono);
+  color: var(--text-h);
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 4px;
+  padding: 1px 6px;
+}
+
+.hint {
+  margin-top: 12px;
+  font-size: 13px;
+}
+
+footer {
+  margin-top: 20px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+  border: 0;
+  color: inherit;
+  background: transparent;
+}
+
+.icon-btn {
+  width: 32px;
+  height: 32px;
+  justify-content: center;
+  border-radius: 8px;
+  color: var(--muted);
+}
+
+.icon-btn:hover,
+.primary:hover {
+  filter: brightness(1.08);
+}
+
+.primary {
+  padding: 8px 14px;
+  border-radius: 10px;
+  color: var(--text-h);
+  background: var(--accent-bg);
+}
